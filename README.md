@@ -35,5 +35,4 @@ A personal finance management application built with Flutter.
 ##  Connect With Me
 
 - GitHub: [AissaKifouche](https://github.com/AissaKifouche)
-- LinkedIn: [Your LinkedIn Profile](
-www.linkedin.com/in/aissa-kifouche)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/aissa-kifouche-8a053a396/)
